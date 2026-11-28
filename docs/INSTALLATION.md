@@ -1,13 +1,13 @@
 # Installation / Installation
 
-**Current status:** local V5.1 owners only; no public download until redistribution rights are confirmed. / Pour les détenteurs de l'archive locale V5.1 uniquement.
+**Current status:** redistribution permission granted; public ZIP prepared, release upload pending. / Autorisation accordée, ZIP préparé, publication en attente.
 
 ## Requirements / Prérequis
 
 - Windows 11, RTSS 7.3.7 with OverlayEditor and HWiNFO64 running.
 - Unispace Bold installed separately from its official source: https://typodermicfonts.com/public-domain/
 - Original RTSS `sample.png` present in `Plugins\Client\Overlays`.
-- Local validated V5.1 ZIP (see [validation](V5.1-VALIDATION.md)).
+- Validated V5.1 ZIP (see [validation](V5.1-VALIDATION.md)).
 
 ## Français
 
