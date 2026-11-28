@@ -5,7 +5,7 @@ This is a proposed plan, not a release schedule. / Ce plan est prévisionnel, sa
 | Milestone | Goals / Objectifs | Status / État |
 | --- | --- | --- |
 | V5.1 Compact Dynamic | Preserve the locally validated baseline and original ZIP / Préserver la base validée et son ZIP original | Local stable / Stable locale |
-| V5.2 GitHub Edition | Bilingual docs, rights clearance, verified archive and release preparation / Documentation bilingue, droits, archive vérifiée et préparation de publication | In progress / En cours |
+| V5.2 GitHub Edition | Bilingual docs, rights clearance, verified archive and release preparation / Documentation bilingue, droits, archive vérifiée et préparation de publication | Permission granted; release preparation / Autorisation accordée, préparation en cours |
 | V5.3 Smart Installer | Detect RTSS, back up files, install and restore safely / Détection RTSS, sauvegarde, installation et restauration | Planned / Prévu |
 | V5.4 Update Manager | Opt-in update check, verified downloads, rollback / Recherche de mises à jour, contrôle des téléchargements et retour arrière | Planned / Prévu |
 | V5.5 Dynamic UI | Readability, animation and thermal alert refinements without feature loss / Lisibilité, animations et alertes sans perte de fonctions | Planned / Prévu |
