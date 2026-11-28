@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "version": "5.1.0",
+  "channel": "stable",
+  "published_at": "2026-11-28T17:45:10Z",
+  "release_url": "https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/tag/v5.1.0",
+  "asset": {
+    "name": "Subaru-RTSS-Overlay-v5.1.0.zip",
+    "url": "https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/Subaru-RTSS-Overlay-v5.1.0.zip",
+    "size_bytes": 10026,
+    "sha256": "0f8f7530f3332de4c24d1f9fb85e4f33d3e00de47787f79b8080444fe6c047f6"
+  },
+  "checksums_url": "https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/SHA256SUMS-v5.1.0.txt",
+  "requirements": {
+    "rtss": "7.3.7",
+    "hwinfo64": true,
+    "font": "Unispace Bold"
+  },
+  "compatibility": "Reference MSI configuration tested by maintainer; other systems may require sensor remapping."
+}
