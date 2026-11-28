@@ -6,12 +6,17 @@ Customized by **Subaru-Kuzuky** · Original design by **SpheralComa**
 [English](#english) · [Français](#français) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [V5.1 validation](docs/V5.1-VALIDATION.md) · [Installation](docs/INSTALLATION.md) · [Credits](CREDITS.md) · [Screenshots](screenshots/)
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
-![Local version](https://img.shields.io/badge/local%20stable-V5.1-blue)
+[![Latest release](https://img.shields.io/github/v/release/SUBARU-KUZUKY/Subaru-RTSS-Overlay)](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/SUBARU-KUZUKY/Subaru-RTSS-Overlay/total)](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases)
 ![Windows](https://img.shields.io/badge/Windows-11-0078D4)
 ![RTSS](https://img.shields.io/badge/RTSS-7.3.7-555555)
 ![HWiNFO](https://img.shields.io/badge/HWiNFO64-sensors-008080)
 
-> **Publication status:** V5.1 tested locally in Generation Zero by its maintainer. Redistribution permission has been granted; the first downloadable release is being prepared.
+> **Stable release / Version stable:** v5.1.0 — published 2026-11-28. Tested by the maintainer in Generation Zero on the reference MSI laptop; other configurations are not yet validated.
+
+[![Download latest version / Télécharger](https://img.shields.io/badge/Download-Latest%20Release-238636?style=for-the-badge&logo=github)](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/latest)
+
+[Download v5.1.0 ZIP](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/Subaru-RTSS-Overlay-v5.1.0.zip) · [SHA-256 checksums](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/SHA256SUMS-v5.1.0.txt) · [Installation guide](docs/INSTALLATION.md)
 
 ## English
 
@@ -42,7 +47,7 @@ Other systems may need sensor remapping; universal compatibility is not yet vali
 
 ### Installation and releases
 
-The first public ZIP is prepared for publication. It includes installation instructions and the V5 recovery profile. No release has been uploaded yet. RTSS and HWiNFO64 will remain separate dependencies.
+The [first public release](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/tag/v5.1.0) is available. Download the ZIP above, extract it, and follow the installation guide. It includes the existing installer and V5 recovery profile. RTSS and HWiNFO64 will remain separate dependencies.
 
 ## Français
 
@@ -61,7 +66,7 @@ La configuration de référence est détaillée dans le tableau anglais. Cette v
 
 ### Installation et téléchargements
 
-Le premier ZIP public est préparé avec le guide, l'installateur existant et le profil de secours V5. La Release n'est pas encore publiée.
+La [première version publique](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/tag/v5.1.0) est disponible. Téléchargez le ZIP ci-dessus, décompressez-le et suivez le [guide d'installation](docs/INSTALLATION.md). Il contient l'installateur existant et le profil de secours V5.
 
 ## Redistribution status / Droits de redistribution
 
