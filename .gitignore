@@ -1,4 +1,4 @@
-# Local archives, overlays and third-party assets pending redistribution review
+# Local archives and third-party assets; OVL files remain excluded by default until intentionally imported
 *.zip
 *.ovl
 *.otf
