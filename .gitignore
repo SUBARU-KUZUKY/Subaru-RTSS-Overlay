@@ -1,0 +1,11 @@
+# Local archives, overlays and third-party assets pending redistribution review
+*.zip
+*.ovl
+*.otf
+*.ttf
+sample.png
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
