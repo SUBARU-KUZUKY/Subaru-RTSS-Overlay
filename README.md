@@ -11,7 +11,7 @@ Customized by **Subaru-Kuzuky** · Original design by **SpheralComa**
 ![RTSS](https://img.shields.io/badge/RTSS-7.3.7-555555)
 ![HWiNFO](https://img.shields.io/badge/HWiNFO64-sensors-008080)
 
-> **Publication status:** Documentation only for now. The V5.1 overlay has been tested locally in Generation Zero by its maintainer; downloadable derivative files are not yet available pending redistribution rights review.
+> **Publication status:** V5.1 tested locally in Generation Zero by its maintainer. Redistribution permission has been granted; the first downloadable release is being prepared.
 
 ## English
 
@@ -42,7 +42,7 @@ Other systems may need sensor remapping; universal compatibility is not yet vali
 
 ### Installation and releases
 
-No public overlay package is available yet. Future releases will include installation instructions, ZIP packages and recovery options, subject to rights clearance. RTSS and HWiNFO64 will remain separate dependencies.
+The first public ZIP is prepared for publication. It includes installation instructions and the V5 recovery profile. No release has been uploaded yet. RTSS and HWiNFO64 will remain separate dependencies.
 
 ## Français
 
@@ -61,11 +61,11 @@ La configuration de référence est détaillée dans le tableau anglais. Cette v
 
 ### Installation et téléchargements
 
-Aucun pack OVL public n'est disponible actuellement. Les futures versions pourront inclure des archives ZIP, un guide, un installateur et une restauration, après clarification des droits de redistribution.
+Le premier ZIP public est préparé avec le guide, l'installateur existant et le profil de secours V5. La Release n'est pas encore publiée.
 
 ## Redistribution status / Droits de redistribution
 
-Permission has been requested from the original author: [upstream issue #1](https://github.com/SpheralComa441/RTSS-Overlay/issues/1). Awaiting a response. / Autorisation demandée à l'auteur original, en attente de réponse.
+Permission granted by SpheralComa441 to publish and maintain modified OVL files free of charge on GitHub, including future versions, with clear credit and a link to the original repository. [Author's confirmation](https://github.com/SpheralComa441/RTSS-Overlay/issues/1#issuecomment-7242857541). / Autorisation accordée sous ces conditions.
 
 ## Credits / Crédits
 
@@ -75,9 +75,9 @@ Permission has been requested from the original author: [upstream issue #1](http
 - **HWiNFO64** — hardware sensor data / données des capteurs.
 - **Unispace Bold** — typography / typographie.
 
-The original project and third-party assets retain their respective rights. No license is asserted for the derivative overlay while redistribution permissions are being clarified. This repository is not affiliated with the developers of RTSS or HWiNFO64.
+The original project and third-party assets retain their respective rights. This permission is not a general open-source license; third-party rights remain separate. This repository is not affiliated with the developers of RTSS or HWiNFO64.
 
-Les droits des auteurs et des composants tiers restent réservés. Aucune licence n'est attribuée à l'overlay dérivé tant que ses droits de redistribution ne sont pas clarifiés.
+Les droits des auteurs et des composants tiers restent réservés. L'autorisation ne constitue pas une licence open source générale.
 
 ## Contributing / Participer
 
