@@ -3,7 +3,7 @@
 **Advanced animated hardware monitoring for RTSS + HWiNFO64**  
 Customized by **Subaru-Kuzuky** · Original design by **SpheralComa**
 
-[English](#english) · [Français](#français) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+[English](#english) · [Français](#français) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [V5.1 validation](docs/V5.1-VALIDATION.md)
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Local version](https://img.shields.io/badge/local%20stable-V5.1-blue)
