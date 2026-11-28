@@ -2,6 +2,9 @@
 
 ## Unreleased / Non publié
 
+- Added detailed RTSS/HWiNFO64 setup and sensor mapping guide, plus experimental read-only Hardware Check 0.1 (Windows validation pending).
+- Ajout du guide de configuration et du détecteur matériel expérimental en lecture seule (tests Windows à effectuer).
+
 - Added Generation Zero screenshot to README and gallery, bilingual contribution rules, issue templates and pull request checklist.
 - Ajout de la capture Generation Zero, des règles de contribution bilingues, des modèles de signalement et de la checklist PR.
 
