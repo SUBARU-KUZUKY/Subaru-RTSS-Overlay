@@ -3,7 +3,7 @@
 **Advanced animated hardware monitoring for RTSS + HWiNFO64**  
 Customized by **Subaru-Kuzuky** · Original design by **SpheralComa**
 
-[English](#english) · [Français](#français) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [V5.1 validation](docs/V5.1-VALIDATION.md) · [Installation](docs/INSTALLATION.md) · [Credits](CREDITS.md) · [Screenshots](screenshots/)
+[English](#english) · [Français](#français) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [V5.1 validation](docs/V5.1-VALIDATION.md) · [Installation](docs/INSTALLATION.md) · [Credits](CREDITS.md) · [Screenshots](screenshots/) · [Contributing](CONTRIBUTING.md)
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 [![Latest release](https://img.shields.io/github/v/release/SUBARU-KUZUKY/Subaru-RTSS-Overlay)](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/latest)
@@ -17,6 +17,14 @@ Customized by **Subaru-Kuzuky** · Original design by **SpheralComa**
 [![Download latest version / Télécharger](https://img.shields.io/badge/Download-Latest%20Release-238636?style=for-the-badge&logo=github)](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/latest)
 
 [Download v5.1.0 ZIP](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/Subaru-RTSS-Overlay-v5.1.0.zip) · [SHA-256 checksums](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/SHA256SUMS-v5.1.0.txt) · [Installation guide](docs/INSTALLATION.md)
+
+## In-game preview / Aperçu en jeu
+
+[![V5.1 Compact Dynamic overlay in Generation Zero](screenshots/generation-zero-v5.1.jpg)](screenshots/generation-zero-v5.1.jpg)
+
+*Generation Zero · V5.1 Compact Dynamic · 2560 × 1600 (in-game resolution) · Direct3D 11 · RTX 5070 Laptop · Core Ultra 7 255HX. Original design by [SpheralComa](https://github.com/SpheralComa441/RTSS-Overlay), customized by Subaru-Kuzuky.*
+
+[More details / Plus de détails](screenshots/README.md)
 
 ## English
 

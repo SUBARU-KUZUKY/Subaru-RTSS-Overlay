@@ -2,6 +2,9 @@
 
 ## Unreleased / Non publié
 
+- Added Generation Zero screenshot to README and gallery, bilingual contribution rules, issue templates and pull request checklist.
+- Ajout de la capture Generation Zero, des règles de contribution bilingues, des modèles de signalement et de la checklist PR.
+
 - Future development: installation improvements and update checking (not yet implemented).
 - Développement à venir : amélioration de l'installation et vérification des mises à jour (non implémentées).
 
