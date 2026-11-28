@@ -1,0 +1,26 @@
+# Changelog / Historique
+
+## Unreleased / Non publié
+
+- Public documentation repository initialized.
+- Bilingual project overview and proposed roadmap.
+- Original design attribution and redistribution review.
+- No overlay files or downloadable release published.
+
+- Dépôt public de documentation initialisé.
+- Présentation bilingue et feuille de route prévisionnelle.
+- Crédits du design original et vérification des droits.
+- Aucun fichier OVL ni pack téléchargeable publié.
+
+## V5.1 Compact Dynamic — 2026-11-28 (local baseline / base locale)
+
+Reported by the maintainer as working in Generation Zero on the reference MSI laptop. / Version déclarée fonctionnelle par le mainteneur dans Generation Zero sur le MSI de référence.
+
+- Compact overlay with FPS, AVG, 1% low, 0.1% low and frametime.
+- CPU/GPU readings, 20 CPU cores, VRAM and RAM.
+- Animated fan, circular gauges, dynamic graphs and color-coded thermal alerts.
+- Unispace Bold.
+
+This describes the existing local baseline, not a public release or a verified file-level diff. Earlier changes will be documented when the validated archives are available.
+
+Il s'agit de la base locale existante, et non d'une release publique ni d'une comparaison de fichiers vérifiée. Les changements antérieurs seront documentés à partir des archives validées.
