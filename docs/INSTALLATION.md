@@ -2,6 +2,8 @@
 
 **Current status:** [v5.1.0 available](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/tag/v5.1.0). / Version publique disponible.
 
+For detailed software configuration and troubleshooting, see [RTSS + HWiNFO64 setup / Configuration complète](RTSS-HWINFO-SETUP.md).
+
 ## Requirements / Prérequis
 
 - Windows 11, RTSS 7.3.7 with OverlayEditor and HWiNFO64 running.
