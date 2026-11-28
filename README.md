@@ -18,6 +18,12 @@ Customized by **Subaru-Kuzuky** · Original design by **SpheralComa**
 
 [Download v5.1.0 ZIP](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/Subaru-RTSS-Overlay-v5.1.0.zip) · [SHA-256 checksums](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/SHA256SUMS-v5.1.0.txt) · [Installation guide](docs/INSTALLATION.md)
 
+## Setup and hardware detection / Configuration et détection
+
+[RTSS + HWiNFO64 setup guide](docs/RTSS-HWINFO-SETUP.md) · [Hardware Check 0.1 preview](docs/HARDWARE-CHECK.md)
+
+The hardware check is experimental, read-only and not yet tested on Windows. It does not remap sensors or modify the stable overlay.
+
 ## In-game preview / Aperçu en jeu
 
 [![V5.1 Compact Dynamic overlay in Generation Zero](screenshots/generation-zero-v5.1.jpg)](screenshots/generation-zero-v5.1.jpg)
