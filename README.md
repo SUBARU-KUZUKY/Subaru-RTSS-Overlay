@@ -3,7 +3,7 @@
 **Advanced animated hardware monitoring for RTSS + HWiNFO64**  
 Customized by **Subaru-Kuzuky** · Original design by **SpheralComa**
 
-[English](#english) · [Français](#français) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [V5.1 validation](docs/V5.1-VALIDATION.md)
+[English](#english) · [Français](#français) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [V5.1 validation](docs/V5.1-VALIDATION.md) · [Installation](docs/INSTALLATION.md) · [Credits](CREDITS.md) · [Screenshots](screenshots/)
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Local version](https://img.shields.io/badge/local%20stable-V5.1-blue)
@@ -62,6 +62,10 @@ La configuration de référence est détaillée dans le tableau anglais. Cette v
 ### Installation et téléchargements
 
 Aucun pack OVL public n'est disponible actuellement. Les futures versions pourront inclure des archives ZIP, un guide, un installateur et une restauration, après clarification des droits de redistribution.
+
+## Redistribution status / Droits de redistribution
+
+Permission has been requested from the original author: [upstream issue #1](https://github.com/SpheralComa441/RTSS-Overlay/issues/1). Awaiting a response. / Autorisation demandée à l'auteur original, en attente de réponse.
 
 ## Credits / Crédits
 
