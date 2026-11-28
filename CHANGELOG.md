@@ -2,6 +2,11 @@
 
 ## Unreleased / Non publié
 
+- Added bilingual installation and rollback instructions, credits, and screenshot gallery placeholder.
+- Added preventive Git ignore rules for local overlays, archives, fonts and logs.
+- Requested upstream redistribution permission: [issue #1](https://github.com/SpheralComa441/RTSS-Overlay/issues/1).
+- Ajout des guides d'installation et de restauration, des crédits, de l'emplacement des captures et des exclusions Git préventives. Autorisation de redistribution demandée.
+
 - Public documentation repository initialized.
 - Bilingual project overview and proposed roadmap.
 - Original design attribution and redistribution review.
