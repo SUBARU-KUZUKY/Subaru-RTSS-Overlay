@@ -2,24 +2,21 @@
 
 ## Unreleased / Non publié
 
-- Upstream permission granted on 2026-11-28; see [author confirmation](https://github.com/SpheralComa441/RTSS-Overlay/issues/1#issuecomment-7242857541).
-- Prepared v5.1.0 release ZIP with unchanged original files, attribution and English instructions; publication pending.
-- Autorisation accordée, archive de publication préparée sans modification des OVL.
+- Future development: installation improvements and update checking (not yet implemented).
+- Développement à venir : amélioration de l'installation et vérification des mises à jour (non implémentées).
 
-- Added bilingual installation and rollback instructions, credits, and screenshot gallery placeholder.
-- Added preventive Git ignore rules for local overlays, archives, fonts and logs.
-- Requested upstream redistribution permission: [issue #1](https://github.com/SpheralComa441/RTSS-Overlay/issues/1).
-- Ajout des guides d'installation et de restauration, des crédits, de l'emplacement des captures et des exclusions Git préventives. Autorisation de redistribution demandée.
+## v5.1.0 — 2026-11-28 — First Public Release
 
-- Public documentation repository initialized.
-- Bilingual project overview and proposed roadmap.
-- Original design attribution and redistribution review.
-- No overlay files or downloadable release published.
+- [Official release](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/tag/v5.1.0) published with ZIP and SHA-256 checksums; GitHub's asset digest matches the prepared archive.
+- Original author's permission granted; attribution preserved.
+- Original V5.1 and recovery V5 OVL files, installer and French guide preserved byte for byte; added English guide and credits.
+- Public bilingual README, installation and rollback guides, roadmap and validation report.
+- No third-party software, fonts or stock textures bundled.
 
-- Dépôt public de documentation initialisé.
-- Présentation bilingue et feuille de route prévisionnelle.
-- Crédits du design original et vérification des droits.
-- Aucun fichier OVL ni pack téléchargeable publié.
+- Première publication publique avec archive ZIP et contrôle SHA-256 conforme.
+- Autorisation de SpheralComa obtenue, crédits conservés.
+- Fichiers OVL V5.1 et V5 de secours, installateur et guide français inchangés ; guide anglais et crédits ajoutés.
+- Documentation bilingue et rapport de validation.
 
 ## V5.1 Compact Dynamic — 2026-11-28 (local baseline / base locale)
 
