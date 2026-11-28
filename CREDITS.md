@@ -6,10 +6,12 @@
 - HWiNFO64: hardware monitoring.
 - Ray Larabie / Typodermic Fonts: Unispace Bold typography.
 
-## Redistribution status / Droits de redistribution
+## Redistribution permission / Autorisation de redistribution
 
-A request for permission has been submitted: [upstream issue #1](https://github.com/SpheralComa441/RTSS-Overlay/issues/1).
+On 2026-11-28, SpheralComa441 granted Subaru-Kuzuky permission to publish and maintain modified OVL files free of charge on GitHub, including future modified versions, provided clear attribution and a link to the original repository are maintained.
 
-The original repository has no declared license in its GitHub metadata as of 2026-11-28. Permission is pending. No derivative OVL or bundled third-party files are published here. Third-party software, stock textures and font files must be obtained separately unless their redistribution rights are independently confirmed.
+[Original author confirmation](https://github.com/SpheralComa441/RTSS-Overlay/issues/1#issuecomment-7242857541)
 
-Une demande a été adressée à l'auteur original. Aucun fichier dérivé ne sera publié avant clarification des droits. Les crédits seront conservés dans les futures versions.
+This is a specific permission, not a general MIT/GPL license. Third-party software, RTSS stock textures and font files are not included in the prepared package.
+
+Le 28 novembre 2026, SpheralComa441 a autorisé la publication et la maintenance gratuites sur GitHub des fichiers OVL modifiés, y compris les futures versions, avec crédits clairs et lien vers le dépôt original. Cette autorisation ne constitue pas une licence open source générale.
