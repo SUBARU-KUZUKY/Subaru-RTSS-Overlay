@@ -1,13 +1,13 @@
 # Installation / Installation
 
-**Current status:** redistribution permission granted; public ZIP prepared, release upload pending. / Autorisation accordée, ZIP préparé, publication en attente.
+**Current status:** [v5.1.0 available](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/tag/v5.1.0). / Version publique disponible.
 
 ## Requirements / Prérequis
 
 - Windows 11, RTSS 7.3.7 with OverlayEditor and HWiNFO64 running.
 - Unispace Bold installed separately from its official source: https://typodermicfonts.com/public-domain/
 - Original RTSS `sample.png` present in `Plugins\Client\Overlays`.
-- Validated V5.1 ZIP (see [validation](V5.1-VALIDATION.md)).
+- [Validated V5.1 ZIP](https://github.com/SUBARU-KUZUKY/Subaru-RTSS-Overlay/releases/download/v5.1.0/Subaru-RTSS-Overlay-v5.1.0.zip) (see [validation](V5.1-VALIDATION.md)).
 
 ## Français
 
