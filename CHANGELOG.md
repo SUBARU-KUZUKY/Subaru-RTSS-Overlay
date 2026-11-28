@@ -2,6 +2,10 @@
 
 ## Unreleased / Non publié
 
+- Upstream permission granted on 2026-11-28; see [author confirmation](https://github.com/SpheralComa441/RTSS-Overlay/issues/1#issuecomment-7242857541).
+- Prepared v5.1.0 release ZIP with unchanged original files, attribution and English instructions; publication pending.
+- Autorisation accordée, archive de publication préparée sans modification des OVL.
+
 - Added bilingual installation and rollback instructions, credits, and screenshot gallery placeholder.
 - Added preventive Git ignore rules for local overlays, archives, fonts and logs.
 - Requested upstream redistribution permission: [issue #1](https://github.com/SpheralComa441/RTSS-Overlay/issues/1).
